@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light on Stillwater — a day of lake fishing</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #101c28 radial-gradient(1200px 700px at 50% 38%, #1d3049 0%, #101c28 70%);
+    overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #stage {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas#lake {
+    width: min(100vw, 177.78vh);
+    height: min(56.25vw, 100vh);
+    display: block;
+    cursor: crosshair;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="lake" width="1280" height="720"
+    aria-label="The Last Light on Stillwater: cast into rising rings, hook on the plunge, and reel against the surge."></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
